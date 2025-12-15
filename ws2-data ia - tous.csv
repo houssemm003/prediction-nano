@@ -1,0 +1,124 @@
+﻿Echantillon;DOI_Article;Masse (mg)ou Concentration;Solvant;Temps de sonication (h);Pics_Absorbance (nm);Energie-Gap (eV);Pic_PL (nm);Énergie_PL (eV); TEM (Taille Latérale);DRX;AFM(Épaisseur moyenne et taille laterale);Raman;Structures
+WS2;https://doi.org/10.1021/acs.jpcc.2c05284;WS2 (30 g/L) ;H2O;1 h (première étape) plus 5,5 h (deuxième étape). Cycle : 8 s ON et 2 s OFF;611 nm (Exciton A); NaN;611 nm (Exciton A); 2.029eV(ExcitonA);~50 nm de taille latérale;NaN;NaN;NaN;Monolayer
+WS2;https://doi.org/10.1021/acs.jpcc.2c05284;30 g/L;IPA;1h (première étape) plus 5,5 h (deuxième étape). Cycle : 8 s ON et 2 s OFF;614 nm (Exciton A); NaN;614 nm (Exciton A); 2.019eV(ExcitonA);~50 nm de taille latérale;NaN;NaN;NaN;Monolayer
+WS2;https://doi.org/10.1002/adfm.201503863; C  i  = 30 g L −1;Eau;1 h:Sonication pulsée (6 s ON / 2 s OFF);NaN; NaN;617nm;2.01 eV;⟨L⟩<60 nm (Pour Vf>5%);NaN;hauteur ≈ 0.7–1 nm ;NaN;"Monocouches (1L)	"
+WS2;https://doi.org/10.1002/adfm.201503863; C  i  = 30 g L −1;Eau;1 h:Sonication pulsée (6 s ON / 2 s OFF);NaN; NaN;NaN;NaN; 25–160 nm (moyenne ≈⟨L⟩= 60 nm);NaN;1–8 couches (moyenne ≈ 3.1);Pic 2LA(M) à 352 cm-1.Rapport d'intensité:55%;Petites feuilles
+WS2;https://doi.org/10.1002/adfm.201503863; C  i  = 30 g L −1;Eau;1 h:Sonication pulsée (6 s ON / 2 s OFF);NaN;NaN;NaN;NaN;50–350 nm (moyenne ≈⟨L⟩= 120 nm);NaN;1–17 couches (moyenne ≈ 6.1);Pic 2LA(M) à 352 cm -1.Rapport d'intensité:4%;Grandes feuilles 
+WS2;https://doi.org/10.3390/ma13235315;100 mg;"DI-water / IPA (7:3 v/v)	,Tension de surface
+∼40 mN/m (pour le mélange 7:3)";3h;623nm(exciton A), 510nm(exciton B), 448nm(Exciton C), 383 nm(exciton D);NaN;NaN;NaN;NaN;NaN;"45 ± 7 nm	";"5–6 couches (basé sur ΔRaman ∼68 cm −1
+ ";film mince
+WS2;https://doi.org/10.1039/C4CC08399G; 0,14 mg/ml;NMP;NaN;635 (A);NaN;NaN;NaN;NaN;Réduction de l'ordre vertical (élargissement du pic 002);NaN;Décalage vers des nombres d'onde plus élevés, indiquant la formation de feuillets minces;≤4 layers
+WS2;https://doi.org/10.1039/C4CC08399G;1,46 μg/ml;ACN;NaN;NaN;NaN;NaN;NaN;NaN;Réduction la plus efficace de l'ordre vertical (augmentation du PF);NaN;Décalage vers des nombres d'onde plus élevés.;single and two layer flakes
+WS2;https://doi.org/10.1039/C4CC08399G;0,82 μg/ml;Mélange Ethanol/Eau 50/50;NaN;NaN;NaN;NaN;NaN;NaN;Réduction de l'ordre vertical;NaN;Décalage vers des nombres d'onde plus élevés;" 
+(≥5 layers)"
+WS2;https://doi.org/10.1039/C4CC08399G;0,1 mg/ml;Mélange Ethanol/Eau 50/50;NaN;635 (A), 530 (B), 475(C);NaN;NaN;NaN;NaN;NaN;NaN;"Décalage vers des nombres d'onde plus élevés (E2g1∼353 cm −1, A1g∼425 cm−1
+ )";≤4 layer flakes
+WS2;https://doi.org/10.1038/ncomms5576;poudre WS₂ (~20 g l⁻¹ soit ~20 mg/ml);solution aqueuse ;NaN;~622–625 nm(A);~2.0 eV;pic centré ~625 nm;≈ 1.98–2.0 ;NaN;NaN;~3 nm (incluant ≈1 nm de surfactant);Plus petit (~61 cm⁻¹);Monocouche WS₂
+WS2;https://doi.org/10.1038/ncomms5576;poudre WS₂ (~20 g l⁻¹ soit ~20 mg/ml);solution aqueuse ;NaN;~627–630 nm (red-shift avec l’épaisseur);réduit (~1.3–1.8 eV);NaN;≈ 1.8–1.9 eV ou quasi-nulle;NaN;NaN;"~5–7 nm pour quelques couches ; chaque couche ajoute ~1.9 nm";Plus grand (> 62–64 cm⁻¹, augmente avec N);Multicouche WS₂
+WS2;https://pubs.acs.org/doi/abs/10.1021/acsnano.5b07228;~150 mg de WS₂ exfolié (80 mL, 20 g/L);sodium cholate:6 gL −1(initial) puis 2 gL −1(seconde sonication);1 h (pré-exfoliation) + 5 h (après recollection):Cycles de 6 s ON / 2 s OFF;(610 nm) (Exciton A);~2.03 eV  (Exciton A);NaN;NaN;Taille Latérale Moyenne (⟨L⟩)=60 nm (pour échantillons haute RCF).;NaN;1,9 nm (monocouche apparente);Ratio PL/Raman:élevé (jusqu’à 10–12, corrélé à Vf ~75 %).Pic 2LA(M) à 355 cm -1;Monocouche WS₂
+WS2;https://pubs.acs.org/doi/abs/10.1021/acsnano.5b07228;~150 mg de WS₂ exfolié (80 mL, 20 g/L);sodium cholate:6 gL −1(initial) puis 2 gL −1(seconde sonication);1h (pré-exfoliation) + 5 h (après recollection):Cycles de 6 s ON / 2 s OFF;(622 nm) (Exciton A);~1.98 eV  (Exciton A);NaN;NaN;"Taille Latérale Moyenne (⟨L⟩)=120 nm.
+";NaN;> 1.2 nm jusqu’à 6–10 nm;Ratio PL/Raman:Faible (<1);Multicouche WS₂
+WS2;https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.6b01838;120 mg;40 mL de NVP(solvant/dispersant);4h;640 nm;NaN;NaN;NaN;NaN;NaN;NaN;"E₁₂g: 353.0 cm⁻¹
+A₁g: 417.6 cm⁻¹
+Δ: 64.6 cm⁻¹ (calculated as 417.6 - 353.0)"; Matériau massif (Bulk)
+WS2;https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.6b01838;120 mg;40 mL de NVP(solvant/dispersant);4h;624 nm;1,99 eV;NaN;NaN;(200–300 nm);Pic (002);entre 0,7 et 2 nm, ce qui correspond à 1 à 3 couches;"E₁₂g: 357.0 cm⁻¹
+A₁g: 420.1 cm⁻¹
+Δ: 63.1 cm⁻¹ (calculated as 420.1 - 357.0)";Nanosheets 
+WS2;https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.6b01838;0,05 mg/mL;Éthylène glycol;NaN;322 nm;3,85 eV;445 nm ;2,78 eV;(5–10 nm);NaN;entre 0,7 et 2 nm, ce qui correspond à 1 à 3 couches;"E₁₂g: 358.6 cm⁻¹
+A₁g: 420.1 cm⁻¹
+Δ: 61.5 cm⁻¹ (calculated as 420.1 - 358.6)";nanodots
+WS2;Cardenas-Chirivi, G., Navarrete, C., Lozano, D., Herreño, C., & Hernandez, Y. Non-centrosymmetric features in nanostructured MoS2 and WS2 exfoliated in liquid phase: Supporting information.;NaN;NMP;NaN;NaN;~1,28 eV;NaN;NaN;NaN;NaN;NaN;NaN;Bulk
+WS2;Cardenas-Chirivi, G., Navarrete, C., Lozano, D., Herreño, C., & Hernandez, Y. Non-centrosymmetric features in nanostructured MoS2 and WS2 exfoliated in liquid phase: Supporting information.;NaN;NMP;NaN;NaN;~1,92 eV;NaN;NaN;NaN;NaN;7,940 nm;NaN;nanostructure LPE
+WS2;https://doi.org/10.1063/1.5032466;1g;50 ml de DMF;1 heure et 30 minutes ;" Exciton A : 638 nm.
+    ◦ Exciton B : 527 nm.
+    ◦ Pic C : 464 nm.
+    ◦ Pic D : 423 nm"; 1,94 eV (A) et 2,35 eV(B);"345 nm
+    ◦ 400 nm
+    ◦ 440 nm
+    ◦ Un pic d'intensité plus faible à 550 nm";" ~3,59 ev; ~3,10 eV
+     ~2,82 ev; ~2,25 eV";NaN;Lattice Spacing (002)∼6,18 A˚;NaN;"E¹₂g (cm⁻¹) :~353,79 cm⁻¹ (nanofeuillets) - Largeur du pic réduite, indiquant une meilleure cristallinité ou moins de défauts.
+A₁g (cm⁻¹) :~419,11 cm⁻¹ (nanofeuillets).
+Rapport A₁g/E¹₂g :1,33 (nanofeuillets) - Réduction suggérant une diminution de l'épaisseur, cohérente avec l'exfoliation.";nanosheets de WS2, qui sont stratifiés et hautement cristallins
+WS2;https://pubs.acs.org/doi/10.1021/acs.chemmater.9b02905?goto=supporting-info;20 g L⁻¹; Solution aqueuse de cholate de sodium (SC):6 gL −1initial), puis 2 gL−1 (seconde sonication), et 0,1 gL −1(pour la re-dispersion des sédiments);1 heure (première étape) et 5 heures (deuxième étape);NaN;1,966 eV (Exciton A);NaN;NaN;NaN;NaN;NaN;NaN;Bulk
+WS2;https://pubs.acs.org/doi/10.1021/acs.chemmater.9b02905?goto=supporting-info;20 g L⁻¹; Solution aqueuse de cholate de sodium (SC):6 gL −1initial), puis 2 gL−1 (seconde sonication), et 0,1 gL −1(pour la re-dispersion des sédiments);1 heure (première étape) et 5 heures (deuxième étape);609 nm (Exciton A);2,034 eV;NaN;2,032 eV;NaN;NaN; 1,9 nm;NaN;"Monocouches (1L)	"
+WS2;DOI 10.1088/2053-1583/3/3/035014;1 mg/ml−1; mélange IPA/eau (ratio 7/3);60 minutes;NaN;NaN;610 nm;NaN;NaN;NaN;NaN;NaN;monocouche
+WS2;DOI 10.1088/2053-1583/3/3/035014;1 mg/ml−1;mélange IPA/eau (ratio 7/3);60 minutes;NaN;NaN;655 nm ;NaN;NaN;NaN;NaN;NaN; des défauts et/ou des bords des nanostructures
+WS2;https://pubs.acs.org/doi/abs/10.1021/acsami.7b15614; 1 er Étape de Pré-intercalation au Lithium (Li):6,199 g de WS2 mélangé à 40 mL d'hexane et 8,75 mmol de n-butyllithium  et 2 eme etape LPE:15 mg/mL (concentration initiale)de Li {0,35} WS2(composé pré-intercalé).;1 er Étape de Pré-intercalation au Lithium (Li):40 mL d'hexane et 8,75 mmol de n-butyllithium et 2 eme etape LPE:Solution aqueuse de Cholate de Sodium (SC)/eau (plus efficace que le mélange éthanol-eau)(Concentration SC: 1 mg/mL);LPE:2h;NaN;1,78eV ;NaN;NaN;NaN;NaN; une hauteur apparente d'environ 2,2 ou 3,6 nm;Décalage Δ(A1g−E 12g) Δ diminue d'environ 3 cm −1 par rapport au Bulk;1 à 2 couches 
+WS2;https://doi.org/10.1016/j.ceramint.2019.10.101;NaN; DMSO et d'eau déionisée (proportion molaire 1:1);2h;NaN;NaN;NaN;NaN;"Taille latérale moyenne
+ca. 400 nm";NaN;Épaisseur moyenne de 2,33 nm;NaN;3 couches 
+WS2;https://doi.org/10.1016/j.ceramint.2019.10.101;NaN; DMSO et d'eau déionisée (proportion molaire 1:1);2h;NaN;NaN;NaN;NaN;NaN;NaN;Épaisseur moyenne de 3 nm;NaN; 4–5 couches
+WS2;https://doi.org/10.1016/j.ceramint.2019.10.101;NaN; DMSO et d'eau déionisée (proportion molaire 1:1);2h; 648(A), 538(B), 476(C) and 273 nm ( D) ;NaN;NaN;NaN;NaN;NaN;NaN;"E2g1 à 349,9 cm−1
+ ; A1g à 418,5 cm−1
+ ";WS2 en vrac
+WS2;"https://doi.org/10.1007/s10853-017-1303-3
+";NaN;Eau déionisée ;NaN;NaN;1,3  eV;NaN;NaN;NaN;Pic (002);NaN;"Mode E2g1 (dans le plan) à ∼353,79  cm−1,Mode A 
+1g (hors plan) à ∼419,11  cm−1
+ .";WS2 en vrac (Bulk)
+WS2;https://doi.org/10.1007/s10853-017-1303-3;NaN;Eau déionisée ;NaN;NaN;5,12  eV (∼242 nm);NaN;NaN;NaN;" pic (002) s'est élargi.structure hexagonalevia les pics (002), (101), (008). La structure rhomboédrique via les pics (006), (104), (018). Deux pics supplémentaires intenses à 2θ=16,7 ∘ et 19,1 ∘ qui appartiendraient à la phase 1T-WS2
+​
+ ";NaN;NaN;WS2 Quantum Dots
+WS2;"https://doi.org/10.1007/s10853-017-1303-3
+";NaN;Eau déionisée ;NaN;A (∼635  nm, 1,96  eV) et B (∼530  nm, 2,37  eV) ,Pics C (∼460 nm) et D (∼418 nm) ;NaN;NaN;NaN;NaN; un pic intense du plan (002) et d'autres pics d'intensité moindre pour les plans (004), (006), (008) et (0010);NaN;"Mode E2g1 à ∼356,2  cm−1. Mode A1g à ∼420,18  cm−1
+ . ";Nanofeuilles
+WS2;https://doi.org/10.1016/j.scriptamat.2022.114729;NaN;"	
+N-méthyl pyrrolidone (NMP)";NaN;NaN;∼1,3  eV ou 1,4 eV;NaN;NaN;NaN;" peaks at 14.5º, 28.9 º, 32.8 º, 33.6 º, 39.6 º, 43.9 º, 49.7 º, 58.4 
+º, 60.5 º, 75.9 º which corresponds to the (002), (004), (100), (101), 
+(103), (006), (105), (110), (008) crystal planes ";NaN;" E2g1 à ∼353,79  cm−1 et A1g  à ∼419,11  cm−1
+ ";WS2 en vrac (Bulk)
+WS2;https://doi.org/10.1016/j.scriptamat.2022.114729;NaN;"	
+N-méthyl pyrrolidone (NMP)";NaN;"A: 631.45 nm (~1.96 eV), B:527.9 nm (~2.35 
+eV),C: 459.4 nm (~2.7 eV) andD: 416.3 nm (~2.97 eV)";NaN;NaN;NaN;NaN;" peaks at 14.5º, 28.9 º, 32.8 º, 33.6 º, 39.6 º, 43.9 º, 49.7 º, 58.4 
+º, 60.5 º, 75.9 º which corresponds to the (002), (004), (100), (101), 
+(103), (006), (105), (110), (008) crystal planes ";NaN;356,2  cm−1 (E2g1 ) et ∼420,18  cm−1 (A1g);"	
+Nanofeuilles multicouches "
+WS2;"https://doi.org/10.1038/s41598-019-55776-6
+";NaN;" 80 ml de
+N-methyl-2-pyrrolidinone (NMP)";15h;NaN;3.45 eV ;NaN;Pic d'émission : ~2.28 eV;Taille : 3–11 nm, avec un diamètre moyen de 4.5 ± 0.2 nm. Espace interplanaire : 0.22 nm (plan (103));Pic fort à 14.3° correspondant au plan (002) ;NaN;NaN;Points Quantiques WS₂ 
+WS2;https://doi.org/10.1039/D3NA00862B;1.6 g;80 mL de solution aqueuse de Cholate de Sodium (SC);Première étape : 1 heure.  Deuxième étape : 7 heures;Exciton A:Gamme : 1.98 eV (Grand) à 2.03 eV (Petit);NaN;NaN;NaN;NaN;NaN;"Épaisseur moyenne ⟨N⟩
+:Varie de 2.2 à 4.4 couches.Taille latérale moyenne ⟨L⟩:
+Varie de 35 nm à 97 nm ";NaN;Few-layer  WS₂
+WS2;https://dx.doi.org/10.2139/ssrn.4778807;"240 mg de poudre de WS2
+​
+ "; 80 ml de solution éthanol-eau désionisée (DI water) avec un ratio 50% v/v;Pas moins de 5 heures;614 nm et 645 nm;0,77 eV;NaN;NaN;NaN;NaN;Épaisseur des nanofeuilles : 40−50 nm;"Mode E2g1  à ∼350 cm−1 . Mode A 1g  à 416 cm −1.Différence de décalage Raman : 66 cm−1
+ ";WS2 nanoflakes
+WS2;https://pubs.acs.org/doi/10.1021/acsnano.5b07228;NaN;80 mL de solution aqueuse de Cholate de Sodium (SC);"Première étape : 1 heure ;Deuxième sonication : Sédiment redispersé dans 80 mL de surfactant frais, puis soniqué pendant 5 heures";NaN;NaN;NaN;NaN;NaN;NaN;Taille latérale (⟨L⟩) : 50 nm≤L≤500 nm;NaN;Nanofeuilles WS₂  (1≤N≤10 couches)
+WS2;https://pubs.acs.org/doi/10.1021/acsnano.5b07228;NaN;80 mL de solution aqueuse de Cholate de Sodium (SC);"Première étape : 1 heure ;Deuxième sonication : Sédiment redispersé dans 80 mL de surfactant frais, puis soniqué pendant 5 heures";NaN; 2,06 eV;Pic d'émission typique à ∼612 nm;Pic d'émission typique à  (≈2,023 eV);NaN;NaN;NaN;NaN;"Monocouche WS2
+​
+  "
+WS2;https://pubs.acs.org/doi/10.1021/acsnano.5b07228;NaN;80 mL de solution aqueuse de Cholate de Sodium (SC);"Première étape : 1 heure ;Deuxième sonication : Sédiment redispersé dans 80 mL de surfactant frais, puis soniqué pendant 5 heures";NaN;1,99 eV ;NaN;NaN;NaN;NaN;NaN;NaN;"bicouche WS2
+​
+  "
+WS2;https://doi.org/10.1063/1.5028961; 1gm/L;IPA; 60 minutes.;523 nm et  634 nm;NaN;NaN;NaN;NaN;NaN; 5.4 nm;"E12g =  350.13 cm-1, A1g= 
+418.93 cm-1 et  Différence de décalage Raman : 68.8 cm-1";WS2 nanosheets 
+WS2;https://doi.org/10.1016/j.mssp.2020.105167;200 mg;25 mL de DMF (Diméthylformamide, 99%);NaN; 272 nm;NaN;Émission de haute intensité à 440 nm (∼2.82 eV). Excitation maximale à 372 nm (∼3.33 eV);NaN; Taille latérale variant de 50nm à 300 nm;"Trois pics de réflexion à 2θ=14.5 ∘(002), 29.0∘(004), et 44.0 ∘(006),Espacement d002
+​";Épaisseur des feuillets enroulés estimée entre 3 nm et 10 nm;pic E2g1 à 355.8 cm −1;Nanoscrolls WS2  1D
+WS2;https://pubs.acs.org/doi/10.1021/acsnano.5b06653;"0.16 mg⋅mL−1
+ ";F108 ;4h;665 nm;NaN;NaN;NaN;La taille latérale (diamètre) est entre 1.5 et 3.5 nm;NaN;Hauteur de pas typique d'environ 0.6 nm;E2g1  à 366 cm−1 et A1g à 431 cm−1;Nanodots de WS2 
+WS2;https://doi.org/10.1016/j.jcis.2017.11.044;"0.2 mg⋅mL−1
+ ";7/3 (volume de Éthanol/Eau);8h;NaN;1.9 eV;NaN;NaN;NaN;NaN;épaisseur d'environ ∼4 nm;Décalage du pic E2g1 de 0.6 cm−1 et du pic A1g de 1.4 cm−1;Nanofeuilles
+WS2;https://doi.org/10.1007/s43939-025-00270-2; 120 mg bulk  WS2 ;20 ml EtOH:H2O (1:1) (6 mg/ml) ;2h; Exciton A:631 nm (1.96 eV), Exciton B:520 nm (2.38 eV),Exciton C: 450 nm (2.75 eV) et Exciton D: 415 nm (2.99 eV);1.84 eV;NaN;NaN;NaN;NaN;NaN;"E12g =   352.2 cm-1, A1g= 
+ 421.5 cm-1 et  Différence de décalage Raman :  69.3 cm-1";WS2 exfolié
+WS2;https://doi.org/10.1063/1.5080922;"50 mg de WS2
+​
+  ";(DMF), 10 mL;Varié : 1 h à 13 h;A à 628 nm. B à 526 nm. C à 455 nm .;1.95 eV;NaN;NaN;NaN;"Pics (002);Pic(100)";NaN;Le ratio d'intensité I2LA(M)/I A1g est de 0.78;"(3−4) de nanofeuilles de WS2
+​
+  "
+WS2;https://doi.org/10.1063/1.5080922;"50 mg de WS2
+​
+  ";(DMF), 10 mL;Varié : 1 h à 13 h;NaN;1.4 eV;NaN;NaN;NaN;NaN;NaN;"Mode E2g1
+​(dans le plan):352.2 cm−1 .
+Mode A1g (hors plan):417.4 cm −1 .Mode LA(M):349.1 cm−1";WS2 Massif 
+WS2;https://doi.org/10.1088/2053-1591/abe54f;1 mg/mL;N-Méthyl-2-pyrrolidone (NMP)+2 mg de NaOH;60 h;NaN;NaN;640 nm (A exciton), 660 nm (exciton neutre lié aux défauts), et 675 nm (PL indirecte activée par la contrainte locale). Quatre pics étroits : 629,631,632, et 635 nm;NaN;NaN;NaN;NaN;Modes principaux attribués : LA(M) (175 cm−1), E2g1(Γ) (355 cm−1), et A1g(Γ) (421 cm -1 );" Film Mince Multicouche de WS2
+​"
+WS2;https://doi.org/10.1088/2053-1591/aaa500;10 mg de poudre de WS2;10ml Isopropanol/Eau (IPA/eau) à 20 vol% d'IPA;10h;(A,B et C) observés autour de 630 nm, 530 nm et 475 nm;NaN;Pic centré à 535 nm avec un épaulement à 570 nm ;NaN;NaN; Pics typiques observés à 2θ=16.7 ∘,33.7 ∘ et 51.5 ∘ , correspondant aux plans (002), (004) et (006);Épaisseur :  4 nm et 5 nm;NaN;"Nanofeuilles de WS2
+​
+ "
+WS2;https://doi.org/10.1088/2053-1591/aaa500;10 mg de poudre de WS2;30 vol% EtOH,70 vol% eau;10h;(A,B et C) observés autour de 630 nm, 530 nm et 475 nm;NaN;Pic centré à 535 nm avec un épaulement à 570 nm ;NaN;NaN; Pics typiques observés à 2θ=16.7 ∘,33.7 ∘ et 51.5 ∘ , correspondant aux plans (002), (004) et (006);Épaisseur :  4 nm et 5 nm;NaN;"Nanofeuilles de WS2
+​
+ "
+WS2;https://doi.org/10.1088/2053-1591/aaa500;10 mg de poudre de WS2;40 vol% ACN,60 vol% eau;10h;(A,B et C) observés autour de 630 nm, 530 nm et 475 nm;NaN;Pic centré à 535 nm avec un épaulement à 570 nm ;NaN;NaN; Pics typiques observés à 2θ=16.7 ∘,33.7 ∘ et 51.5 ∘ , correspondant aux plans (002), (004) et (006);Épaisseur :  4 nm et 5 nm;NaN;"Nanofeuilles de WS2
+​
+ "
+WS2;https://doi.org/10.1088/2053-1591/aaa500;10 mg de poudre de WS2;40 vol% MeOH,60 vol% eau;10h;(A,B et C) observés autour de 630 nm, 530 nm et 475 nm;NaN;Pic centré à 535 nm avec un épaulement à 570 nm ;NaN;NaN; Pics typiques observés à 2θ=16.7 ∘,33.7 ∘ et 51.5 ∘ , correspondant aux plans (002), (004) et (006);Épaisseur :  4 nm et 5 nm;NaN;"Nanofeuilles de WS2
+​
+ "

@@ -1,0 +1,109 @@
+﻿Echantillon;DOI_Article;Masse (mg)/Concentration;Solvant;Temps de sonication (h);Pics_Absorbance (nm);Energie de Gap (eV);Pic_PL (nm);Énergie_PL (eV);TEM(Taille moyenne);XRD;Raman;"AFM(Épaisseur et Taille laterale  )	";Structures 
+MoS2;https://doi.org/10.1088/2053-1591/ad22b6;0.1 g;10 mL de DMF;3h;280 nm;4.49 eV;390nm-420nm;NaN;de 1,7 à 6,4 nm et une taille moyenne de 3,6 nm(déterminée par TEM pour le meilleur échantillon (90 °C));NaN;NaN;NaN;n-MoS2 quantum dots (QDs)
+MoS2;https://doi.org/10.1063/5.0235505;0.5 mg/ml;40%eau /60% ethanol;1.5h;610nm(Exciton B) ,670 nm(Exciton A);1.86 eV;NaN;NaN;NaN;NaN;NaN;NaN;nanoflakes
+MoS2;https://doi.org/10.1063/5.0235505;0.5 mg/ml;40%eau /60% ethanol;2h;610nm(Exciton B) ,670 nm(Exciton A);1.91 eV ;NaN;NaN;NaN;NaN;NaN;311 nm;nanoflakes
+MoS2;https://doi.org/10.1063/5.0235505;0.5 mg/ml;40%ethanol /60% eau;1,5h;610nm(Exciton B) ,670 nm(Exciton A);1.66 eV;NaN;NaN;NaN;NaN;NaN;NaN;nanoflakes
+MoS2;https://doi.org/10.1063/5.0235505;0.5 mg/ml;40%ethanol /60% eau;2h;610nm(Exciton B) ,670 nm(Exciton A);1.80 eV;NaN;NaN;NaN;NaN;NaN; 183 nm;nanoflakes
+MoS2;https://doi.org/10.1016/j.jcis.2018.05.026;3 mg/mL; 100  mL de solution aqueuse de cholate de sodium (SC) ;12 heures;NaN;1,48 Ev;NaN;NaN;NaN;NaN;NaN;NaN;Massif/Non séparé
+MoS2;https://doi.org/10.1016/j.jcis.2018.05.026;3 mg/mL; 100  mL de solution aqueuse de cholate de sodium (SC) ;12 heures;NaN;1,66 eV;NaN;NaN;NaN;NaN;NaN;24 nm;Feuillets de ~29 couches
+MoS2;https://doi.org/10.1016/j.jcis.2018.05.026;3 mg/mL;  100  mL de solution aqueuse de cholate de sodium (SC) ;12 heures;NaN;1,76 eV;706 nm;1,75 eV;NaN;NaN;NaN;15 nm;Feuillets de ~18 couches
+MoS2;https://doi.org/10.1016/j.jcis.2018.05.026;3 mg/mL;  100  mL de solution aqueuse de cholate de sodium (SC) ;12 heures;NaN;1,81 eV;NaN;NaN;NaN;NaN;NaN;11nm;Feuillets de ~14 couches
+MoS2;https://doi.org/10.1016/j.jcis.2018.05.026;3 mg/mL; 100  mL de solution aqueuse de cholate de sodium (SC) ;12 heures;NaN;1,79 eV;NaN;NaN;NaN;NaN;NaN;7 nm;Feuillets de ~8 couches 
+MoS2;https://doi.org/10.1016/j.jcis.2018.05.026;3 mg/mL;  100  mL de solution aqueuse de cholate de sodium (SC) ;12 heures;NaN;1,8 eV;NaN;NaN;NaN;NaN;NaN;6 nm;Feuillets de ~7 couches 
+MoS2;https://doi.org/10.1016/j.jcis.2018.05.026;3 mg/mL;  100  mL de solution aqueuse de cholate de sodium (SC) ;12 heures;NaN;1,74 eV;NaN;NaN;NaN;NaN;NaN;3 nm;Feuillets de ~4 couches 
+MoS2;https://doi.org/10.1016/j.jcis.2018.05.026;3 mg/mL;  100  mL de solution aqueuse de cholate de sodium (SC) ;12 heures;NaN;1.75 eV;690 nm;1.8 eV;NaN;NaN;NaN;1 nm;Feuillets de ~2 couches 
+MoS2;https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.6b01838;120 mg;40 mL de NVP(solvant/dispersant);4h;693 nm et 645 nm;NaN;NaN;NaN;NaN;NaN;"E₁₂g: 376.1 cm⁻¹
+A₁g: 402.4 cm⁻¹
+Δ (A₁g - E₁₂g): 26.3 cm⁻¹";NaN; Matériau massif (Bulk)
+MoS2;https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.6b01838;120 mg;40 mL de NVP(solvant/dispersant);4h;671 nm et 610 nm; 1,85 eV et 2,03 eV;NaN;NaN;200–300 nm;Pic (002);"E₁₂g: 382.7 cm⁻¹
+A₁g: 407.4 cm⁻¹
+Δ: 24.7 cm⁻¹";entre 0,7 et 2 nm, ce qui correspond à 1 à 3 couches;Nanosheets 
+MoS2;https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.6b01838;0,05 mg/mL;Éthylène glycol;NaN;296 nm;4,18 eV;500 nm;2,48 eV;5–10 nm;NaN;"E₁₂g: 382.7 cm⁻¹
+A₁g: 407.4 cm⁻¹
+Δ: 24.7 cm⁻¹";entre 0,7 et 2 nm, ce qui correspond à 1 à 3 couches;Nanodots
+MoS2;Cardenas-Chirivi, G., Navarrete, C., Lozano, D., Herreño, C., & Hernandez, Y. Non-centrosymmetric features in nanostructured MoS2 and WS2 exfoliated in liquid phase: Supporting information.;NaN;NMP;NaN;NaN;~1,12 eV;NaN;NaN;NaN;NaN;NaN;NaN;Bulk
+MoS2;Cardenas-Chirivi, G., Navarrete, C., Lozano, D., Herreño, C., & Hernandez, Y. Non-centrosymmetric features in nanostructured MoS2 and WS2 exfoliated in liquid phase: Supporting information.;NaN;NMP;NaN;NaN;~1,43 eV ;NaN;NaN;NaN;NaN;NaN;4,542 nm;nanostructure LPE
+MoS2;https://pubs.acs.org/doi/10.1021/acs.chemmater.9b02905?goto=supporting-info;20 g L⁻¹;Solution aqueuse de cholate de sodium (SC);1 heure (première étape) et 5 heures (deuxième étape)avec un cycle de 6 s ON / 2 s OFF;NaN;1,846 eV (Exciton A );NaN;NaN;NaN;NaN;NaN;NaN;Bulk
+MoS2;https://pubs.acs.org/doi/10.1021/acs.chemmater.9b02905?goto=supporting-info;20 g L⁻¹;Solution aqueuse de cholate de sodium (SC);1 heure (première étape) et 5 heures (deuxième étape)avec un cycle de 6 s ON / 2 s OFF;661 nm;1,877 eV(Exciton A );NaN;1,891 eV (Exciton A );NaN;NaN;NaN;1,9 nm;monocouches 
+MoS2;DOI 10.1088/2053-1583/3/3/035014;1 mg/ml;NMP ou mélange IPA/eau (ratio 7/3);60 minutes;NaN;1,9 eV;exciton A à 655 nm; 1,89 eV(Exciton A );NaN;NaN;NaN;NaN;monocouches 
+MoS2;DOI 10.1088/2053-1583/3/3/035014;1 mg/ml;NMP ou mélange IPA/eau (ratio 7/3);60 minutes;NaN;NaN;605 nm (Exciton B) ;NaN;NaN;NaN;NaN;NaN; bi-couches à quelques couches
+MoS2;10.1088/2053-1591/add0f9;"	
+15 mg ";50 ml de DMF;" 60 minutes (MoS2-60)
+";NaN;NaN;NaN;NaN; Les bords observés étaient formés par trois couches. d-spacing de 0,665 nm pour les bords;Structure cristalline hexagonale. A présenté la plus petite 18,1582 nm (Minimum).Indice de Cristallinité {CI}) (%):83,5465% (Maximum).Pic (002) 2\theta (^{\circ}):14,4273  ;La différence entre les modes Raman E^1_2g et A_1g  est de 24 cm^-1;NaN;Présence de nombreux petits fragments minces avec des morphologies variées, y compris des structures triangulaires et en forme de ruban (ribbon-like structures)
+MoS2;10.1088/2053-1591/add0f9;15 mg;50 ml de DMF;5 minutes (MoS2-5),;NaN;NaN;NaN;NaN;Distance intercouche:0,619 nm (Aiguille, plan (002)); Structure cristalline hexagonale. Affiché la meilleure séparation des couches. Longueur de cristallite (Lc ) : 21,6675 nm.Indice de Cristallinité {CI}) (%):61,1388%.Pic (002) 2\theta (^{\circ}):14,4006;NaN;NaN;Structures Tubulaires en Forme d'Aiguille
+MoS2;10.1088/2053-1591/add0f9;15 mg;50 ml de DMF; 15 minutes (MoS2-15);NaN;NaN;NaN;NaN;"Pliage d'une feuille de MoS2
+composée de cinq couches. d-spacing de 0,638 nm pour la feuille pliée"; Structure cristalline hexagonale. Lc : 39,3137 nm (la plus grande parmi les échantillons exfoliés).Indice de Cristallinité {CI}) (%):74,3524%.Pic (002) 2\theta (^{\circ}):14,4112 ;NaN;NaN; Des structures en forme d'aiguilles ainsi que des nanostructures incurvées de type fullerène (FLM) et des structures en spirale (spiral-like structures)
+MoS2;https://pubs.acs.org/doi/10.1021/am404161k;1% p/p (w/w) de MoS2 en vrac;Eau Milli-Q (filtrée);17h;NaN;1,22 eV;NaN;NaN;NaN;NaN;"Pic E2g : 380 cm −1 et Pic A1g: 408 cm −1
+ ";;MoS2 en vrac (Bulk)
+MoS2;https://pubs.acs.org/doi/10.1021/am404161k;1% p/p (w/w) de MoS2 en vrac;Eau Milli-Q (filtrée);17h;A à 670 nm et B à 627 nm;1,97 eV;NaN; 1,97 eV;NaN;NaN;"Pic E2g : 382 cm −1 et Pic A1g: 406 cm −1 et  Différence de fréquence (Δω=A1g−E2g ) : ∼4 cm−1
+ 
+ ";Dimensions latérales : 50–90 nm;MoS2 exfolié(few layers)
+MoS2;https://pubs.acs.org/doi/10.1021/am404161k;1% p/p (w/w) de MoS2 en vrac;Eau Milli-Q (filtrée);17h;NaN;1,97 eV;NaN;NaN;NaN;NaN;NaN;Épaisseur dominante : 1,5–2 nm;monocouches MoS2
+MoS2;https://doi.org/10.1016/j.apsusc.2020.145588;4000 mg;200 mL d'eau déionisée; Durée totale : 8 h; Pic A  à 678 nm. Pic B à 620 nm. Pics C et D à 477 nm et 403 nm;NaN;NaN;NaN;NaN;NaN;Les modes E2g et A1g montrent un décalage vers le bleu (blue shift). A1g positionné entre 404 et 406 cm−1 , indiquant l'exfoliation;Taille latérale : ∼300 nm;Nanosheets de MoS2 multicouches
+MoS2;https://doi.org/10.1016/j.apsusc.2020.145588;4000 mg;200 mL d'eau déionisée; Durée totale : 8 h;NaN;NaN;NaN;NaN; Séparation des couches à l'arête : ∼0,65 nm;NaN;NaN;Épaisseur : ∼6,5 nm; 9–10 couches
+MoS2;https://doi.org/10.1016/j.apsusc.2020.145588;4000 mg;200 mL d'eau déionisée; Durée totale : 8 h;NaN;NaN;NaN;NaN;NaN;NaN;E2g à 378,3 cm −1 et A1g à 403,9 cm−1;NaN;MoS2 en vrac 
+MoS2;https://doi.org/10.1016/j.jcat.2020.09.009;"30 mg de poudre de MoS2
+2H (pureté 99,5%)";30 mL de DMF (MoS2 -a);Durée : 12 heures; Pics A (∼670 nm) et B (∼610 nm);NaN;NaN;NaN;NaN;"Pic (002) faible et large. Expansion intercouche le long de l'axe c : Δd≈0,07 A˚
+ ";NaN;Épaisseur (AFM)): 50 A˚ (5 nm);"Nanofeuilles ultrafines de MoS2
+​de phase 2H"
+MoS2;https://doi.org/10.1016/j.jcat.2020.09.009;"31 mg de poudre de MoS2
+2H (pureté 99,5%)";30 mL de NMP (MoS2 -b);Durée : 12 heures; Pics A (∼670 nm) et B (∼610 nm);NaN;NaN;NaN;NaN;"Pic (002) faible et large. Expansion intercouche le long de l'axe c : Δd≈0,07 A˚
+ ";NaN;Épaisseur (AFM)): 70 A˚ (7 nm);"Nanofeuilles ultrafines de MoS2
+​de phase 2H"
+MoS2;https://doi.org/10.1016/j.jcat.2020.09.009;"32 mg de poudre de MoS2
+2H (pureté 99,5%)";30 mL de Formamide(MoS2 -c);Durée : 12 heures; Pics A (∼670 nm) et B (∼610 nm);NaN;NaN;NaN;NaN;"Pic (002) faible et large. Expansion intercouche le long de l'axe c : Δd≈0,07 A˚
+ ";NaN;Épaisseur (AFM): 32 A˚ (3,2 nm); 5 couches
+MoS2;https://doi.org/10.1016/j.jcat.2020.09.009;"33 mg de poudre de MoS2
+2H (pureté 99,5%)";"30 mL de DMF ,NMP ;Formamide";Durée : 12 heures;NaN;NaN;NaN;NaN;NaN;NaN;E2g1 à 380  cm−1 et A1g à 405  cm−1;NaN;MoS2 en vrac 
+MoS2;https://pubs.acs.org/doi/10.1021/acssuschemeng.9b04057; 1000 mg; 8 mL de IPA;1h;NaN;1,8 eV;NaN;NaN;NaN;NaN;NaN;épaisseur inférieure à 2,0 nm;"moins de 3 couches (MoS2
+Nanofeuilles)"
+MoS2;https://pubs.acs.org/doi/10.1021/acssuschemeng.9b04057; 1000 mg; 8 mL de IPA;1h;"Pics intrinsèques A1 à 676 nm et B1
+​à 616 nm";1,8 eV;NaN;NaN;NaN;Pic (002) s'élargit et se décale à 14,28 ∘;NaN;épaisseur:0.5- 2.0 nm  et taille laterale :80-120 nm;MoS2 Nanofeuilles
+MoS2;https://pubs.acs.org/doi/10.1021/acssuschemeng.9b04057; 1000 mg; 8 mL de IPA;1h;NaN;1,2 eV;NaN;NaN;NaN;Pic (002) à 14,43∘;"E2g1 à 381,1 cm−1 et A1g à 403,7 cm−1
+ ";NaN;MoS2 en vrac (Bulk)
+MoS2;https://doi.org/10.3390/nano12183171;160 mg ;Eau distillée (distilled water),;6h;Pic A à 670 nm, Pic B à 607 nm, Pic C à 448 nm, Pic D à 398 nm;1,77 eV;NaN;NaN;NaN;Élargissement du pic (002);NaN;NaN;MoS2 Exfolié (Nanoflakes)
+MoS2;https://doi.org/10.1039/D3NA00862B;1.6 g;80 mL de solution aqueuse de Cholate de Sodium (SC);Première étape : 1 heure.  Deuxième étape : 7 heures;Exciton A : Gamme : 1.87 eV (Moyen) à 1.89 eV (Petit);NaN;NaN;NaN;NaN;NaN;NaN;"Épaisseur moyenne ⟨N⟩:Varie de 2.2 à 4.4 couches.Taille latérale moyenne ⟨L⟩:
+de 35 nm à 97 nm ";Few-layer MoS₂ 
+MoS2;https://doi.org/10.3389/fchem.2020.612418;0.5 g;N-méthyl-2-pyrrolidone (NMP) (10 mL);6 h ;NaN;1.2 eV;NaN;NaN;NaN;"Pics proéminents à (002). Autres réflexions faibles à (100), (103), (006), et (105). 2θ=14.4°(002) ; 2θ=39.56°(103) ; 2θ=49.8°(105). ";Peak E2g1: 378 cm−1. Peak A1g : 408 cm −1 . Distance Δ: 30 cm−1;NaN;MoS₂ Massif (Bulk)
+MoS2;https://doi.org/10.3389/fchem.2020.612418;0.5 g;N-méthyl-2-pyrrolidone (NMP) (10 mL);6 h ;NaN;1.8 eV;NaN;NaN;NaN;"Un seul pic maintenu à 2θ=14.3 ∘(002). Disparition des réflexions (100), (103), et (105). Espacement intercouche (d 
+002 ) calculé à 0.62 nm. ";Peak E2g1: 393 cm−1. Peak A1g: 409 cm −1. Distance Δ: 16 cm−1 (réduction de 30 cm−1). Faible intensité relative;NaN;MoS₂ Exfolié
+MoS2; DOI: 10.1021/acsanm.8b02002;0.5 g;25 ml d'éthylènediamine (EDA)+50 ml de solvant organique (Propylène Carbonate - PC ou Diméthylformamide - DMF);2h; A (1.83 eV) et B (1.99 eV);NaN;NaN;NaN;NaN;Un seul pic principal maintenu à 2θ=14.3°(002) avec une intensité réduite. Espacement intercouche (d 002)Calculé à 0.62 nm pour le MoS2 exfolié;"Pic E2g1:393 cm -1,Pic A1g:409 cm-1 et Différence Δ (cm−1 ):16
+​";Épaisseur : 2 - 2.5 nm;3 à 4 couches 
+MoS2; DOI: 10.1021/acsanm.8b02002;0.5g;25 ml d'éthylènediamine (EDA)+50 ml de solvant organique (Propylène Carbonate - PC ou Diméthylformamide - DMF);2h;NaN;NaN;NaN;NaN;NaN;Pic diffusé à 2θ=14.4∘(002) et d'autres pics à 29 ∘(004), 33 ∘ (001), 34∘(101), 39.56 ∘(103), et 49.8 ∘(105);Pic E2g1:378 cm -1,Pic A1g:408 cm-1 et Différence Δ (cm−1 ):30;NaN;MoS2 Massif (Bulk)
+MoS2;https://doi.org/10.1021/acsnano.3c00280;30 mg;0.5 mL d'Acétonitrile (ACN),30 mL de N-méthyl-2-pyrrolidone (NMP);1 min;Pics excitoniques A et B : Exciton A à 684 nm et Exciton B à 624 nm;NaN;NaN;NaN;NaN;"le plan à 2θ=15∘
+ ";"​Différence entre A1g et E2g1: entre 24 et 25 cm−1
+  ";L'épaisseur moyenne est de 3.9 nm,Taille latérale : (1 à 4 μm);"Nanofeuillets MoS2: 3 à 5 couches
+​"
+MoS2;https://doi.org/10.1007/s12034-022-02655-y;0.05 g; 20 ml de NMP ;Durées testées entre 6 et 30 h;606−616 nm et 670−683 nm;NaN;NaN;NaN;NaN;Pics de diffraction à 14.65 ∘,29.20 ∘,33.68 ∘ , etc. (correspondant aux plans (002), (004), (101), etc.);NaN;NaN;"nanofeuillets de MoS2
+​
+ "
+MoS2;https://doi.org/10.1007/s12034-022-02655-y;0.05 g;" 20 ml de ethanol:distilled water
+ (volume ratio 1:1)";Durées testées entre 6 et 30 h;∼624−626 nm et 685 nm,Bande large centrée autour de 460 nm;NaN;NaN;NaN;NaN;Pics légèrement déplacés par rapport au NMP, ex: 29.20 ∘,32.89 ∘ ,33.68 ∘;NaN;NaN;"nanofeuillets de MoS2
+​
+ "
+MoS2; DOI: 10.1039/c9cp06422b;"1 mg⋅mL−1
+ "; 100 mL  de H2O (Eau);(30, 60, 120 and 180 minutes);A et B (à 669 nm et 606 nm);NaN;NaN;NaN;NaN;"distance interbande est centré autour de 25.0 A˚
+ ";Séparation Δω (modes A1g​−E2g​):Échantillon 1 : 27 cm−1 ;NaN;"Nanofeuillets de MoS2
+​
+ "
+MoS2;https://doi.org/10.1007/s43939-025-00270-2; 60 mg bulk  MoS2;20 ml IPA (3 mg/ml);2h;"Exciton A : 668 nm (1.86 eV) ;
+ExcitonB: 611 nm (2.03 eV) ,C: 451 nm (2.75 eV) ; D: 400 nm (3.10 eV)";1.75 eV;NaN;NaN;NaN;NaN;"E2g1  à 380.4 cm −1  et A1g à 405.2 cm −1;Différence de décalage Raman : 24.6 cm-1 ";NaN; MoS2 flakes exfoliés
+MoS2;http://dx.doi.org/10.1155/2014/852735;1g;0.8 mL de N-meˊthyl-2-pyrrolidone (NMP)+10 mL de NMP;100 min;680 nm (pic A) et 621 nm (pic B),Pics supplémentaires : 394 nm et 460 nm;NaN;440 nm;NaN;NaN;Pics : (002, 004, 100, 101, 103, 006, 105, 110 et 008).Distance intercouche : 0.65 nm ; E2g1​ à 379 cm−1 et A1g​ à 404 cm−1;Épaisseur (typique) : ∼5 nm,et Taille latérale moyenne : Environ 200 nm, correspondant à 7 monocouches de MoS2;Nanofeuilles de MoS2(Exfoliées)
+MoS2;https://doi.org/10.1007/978-3-319-97604-4_7;2 mg/mL;NMP;2 h, 3 h et 4 h;609 nm (A band, 2.04 eV) et 668 nm (B band, 1.86 eV),386 nm (C band, 3.21 eV) et 443 nm (D band, 2.79 eV);NaN;NaN;1.89 eV;NaN;NaN; E2g1​  à 382.5 cm−1 et A1g​  à 408.8 cm−1 et Différence de décalage : 26.3 cm−1;NaN;Nanofeuilles  5–6 couches d'épaisseur de MoS2 Exfoliées
+MoS2;https://doi.org/10.1002/slct.202102439;NaN;DMF;NaN;NaN;NaN;NaN;1.65 eV;NaN;NaN;"RAMAN (ΔK spécifique):25.5 cm −1
+ ";NaN;" Nanofeuilles de MoS2
+​
+  "
+MoS2;https://doi.org/10.1002/slct.202102439;NaN;NMP;NaN;NaN;NaN;NaN;1.78 eV;NaN;NaN;"RAMAN (ΔK spécifique):	
+24.7 cm −1
+ ";epaisseur:14 nm (12 couches);" Nanofeuilles de MoS2
+​
+  "
+MoS2; DOI: 10.1039/c4ra09001b;150 mg de poudre de MoS2;20 mL de NMP;80 min;"Pics excitoniques A & B : 674 nm (A) et 614 nm (B).
+Pics supplémentaires C & D : 450 nm (C) et 403 nm (D)";Transition A exciton : 1.86 eV (674 nm). Transition B exciton : 2.04 eV (614 nm);Centré autour de 477 nm (250 W) et 485 nm (400 W) pour une excitation à 375 nm;NaN;"TEM (Distribution 250 W):
+Taille latérale principale : 15 à 35 nm, avec une FWHM de 34 nm.TEM (Distribution 400 W)
+Taille latérale : 20 à 120 nm, avec une FWHM de 88 nm .";NaN;NaN;NaN;" Nanofeuilles de MoS2
+​
+  "
+MoS2;https://doi.org/10.1063/5.0001325;30 mg; 30 ml of methanol ;30h; ∼666 nm (A) et 614 nm (B), ∼466 nm (C) et 393 nm (D);NaN; Pic fort et large centré autour de 402 nm ;NaN;NaN;NaN;"ΔK=24.9 cm −1
+ ";Taille laterale : 15-23 nm;Nanofeuilles de MoS2(Exfoliées)
